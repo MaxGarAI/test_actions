@@ -1,4 +1,5 @@
 # pyrefly: ignore [missing-import]
+"""Simple FastAPI service that provides the current server time."""
 from fastapi import FastAPI
 from datetime import datetime
 
